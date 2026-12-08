@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smiley Drawing</title>
+</head>
+<body>
+
+<canvas id="myCanvas" width="300" height="300"
+style="border:1px solid black;">
+</canvas>
+
+<script>
+var c = document.getElementById("myCanvas");
+var ctx = c.getContext("2d");
+
+// Face
+ctx.beginPath();
+ctx.arc(150, 150, 80, 0, 2 * Math.PI);
+ctx.fillStyle = "yellow";
+ctx.fill();
+ctx.stroke();
+
+// Left eye
+ctx.beginPath();
+ctx.arc(120, 125, 8, 0, 2 * Math.PI);
+ctx.fillStyle = "black";
+ctx.fill();
+
+// Right eye
+ctx.beginPath();
+ctx.arc(180, 125, 8, 0, 2 * Math.PI);
+ctx.fill();
+
+// Smile
+ctx.beginPath();
+ctx.arc(150, 150, 40, 0, Math.PI);
+ctx.stroke();
+
+</script>
+
+</body>
+</html>
